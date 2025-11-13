@@ -1,0 +1,25 @@
+public class Nomor5 {
+    public static void main(String[] args) {
+
+        // Half Triangle
+        System.out.println("Half Triangle:");
+        for (int i = 1; i <= 5; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+
+        // Full Triangle
+        System.out.println("\nFull Triangle:");
+        for (int i = 1; i <= 5; i++) {
+            for (int j = i; j < 5; j++) {
+                System.out.print(" ");
+            }
+            for (int k = 1; k <= (2 * i - 1); k++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}
